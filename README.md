@@ -17,6 +17,8 @@ npm start         # http://127.0.0.1:8792
 
 Open the page, choose a goal, press **Load demo report**, then **Analyse my panel**.
 
+![BPI beta result screen](docs/beta-screenshot.png)
+
 API (local server):
 
 - `GET  /api/health`
