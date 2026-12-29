@@ -1,0 +1,17 @@
+{
+  "name": "lifescan-bpi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "LifeScan VERLIRA — Biomarker Panel Intelligence (BPI) Wave 1 build (LSC-141 / LSC-13169)",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5"
+  },
+  "devDependencies": {
+    "pdfkit": "^0.21.0"
+  }
+}

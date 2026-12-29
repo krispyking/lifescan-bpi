@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>VERLIRA — Biomarker Panel Intelligence · private beta</title>
+  <meta name="description" content="VERLIRA Biomarker Panel Intelligence — Wave 1 private beta. Information only; not medical advice." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><span class="mark">V</span> VERLIRA <span class="lite">Biomarker Panel Intelligence</span></a>
+    <span class="pill">Private beta · not medical advice</span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Wave 1 · D2C · build 0.1.0-beta</p>
+    <h1>Your biomarkers, put in context.</h1>
+    <p class="lede">Upload a lab panel, choose what you are working on, and see a clinician-ready summary of what is in range — and what is worth discussing. This beta does not diagnose, prescribe or sell anything.</p>
+    <div class="notice">DRAFT clinical rule set pending clinical review. Every result is a discussion prompt, not a diagnosis. If a result is far outside the report range, contact a clinician.</div>
+  </section>
+
+  <form id="intake" novalidate>
+    <section class="card step">
+      <div class="stephead"><span class="num">01</span><div><h2>What are you working on?</h2><p>Your goal sets which markers are surfaced first. All measured markers remain visible.</p></div></div>
+      <div class="goals" id="goals"></div>
+    </section>
+
+    <section class="card step">
+      <div class="stephead"><span class="num">02</span><div><h2>A little context</h2><p>These details change which safety gates apply. They stay in this browser in the beta.</p></div></div>
+      <div class="fields">
+        <label>Age <input name="age" type="number" min="1" max="120" value="40" required /></label>
+        <label>Sex
+          <select name="sex">
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="">Prefer not to say</option>
+          </select>
+        </label>
+      </div>
+      <fieldset class="checks">
+        <legend>Anything that should pause self-directed suggestions?</legend>
+        <label><input type="checkbox" name="pregnant" /> Pregnant</label>
+        <label><input type="checkbox" name="breastfeeding" /> Breastfeeding</label>
+        <label><input type="checkbox" name="tryingToConceive" /> Trying to conceive</label>
+        <label><input type="checkbox" name="chronicKidneyDisease" /> Chronic kidney disease</label>
+        <label><input type="checkbox" name="anticoagulant" /> Taking a blood thinner</label>
+      </fieldset>
+    </section>
+
+    <section class="card step">
+      <div class="stephead"><span class="num">03</span><div><h2>Your lab report</h2><p>Paste the report text, or load the demo. PDF text-layer parsing is available through the local API (<code>POST /api/parse-pdf</code>); scanned images are out of scope.</p></div></div>
+      <div class="samplebar">
+        <button type="button" class="ghost" id="loadSample">Load demo report</button>
+        <button type="button" class="ghost" id="loadAxa">Load AXA-format demo</button>
+        <button type="button" class="ghost" id="loadNormal">Load all-normal demo</button>
+        <span class="hint">Synthetic demo data only.</span>
+      </div>
+      <label class="sr" for="report">Lab report text</label>
+      <textarea id="report" name="report" rows="13" spellcheck="false" placeholder="Paste the text layer of a lab report here…"></textarea>
+      <p class="warn" id="inputWarn" role="status"></p>
+    </section>
+
+    <div class="actionrow">
+      <button type="submit" class="primary">Analyse my panel →</button>
+      <button type="button" class="ghost" id="clearBtn">Clear</button>
+    </div>
+  </form>
+
+  <section id="results" hidden aria-live="polite"></section>
+
+  <section class="card about">
+    <h2>What this beta is — and is not</h2>
+    <ul>
+      <li><b>It is a discussion aid.</b> It lists findings and questions to take to a clinician. It is not a diagnosis or a prescription.</li>
+      <li><b>It does not give doses.</b> No supplement or peptide is sold or prescribed here.</li>
+      <li><b>It pauses when a safety gate fires.</b> Pregnancy, breastfeeding, under-18, kidney disease or a blood thinner will block suggestions and ask for clinician review.</li>
+      <li><b>It shows its evidence tier.</b> Tiers are draft classifications pending clinical review.</li>
+      <li><b>It keeps this beta run in your browser.</b> No report is sent to a server by this static page.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">VERLIRA — working brand name, trademark not yet filed. · DRAFT v0.1.0-beta · Rule set requires clinical sign-off before any user-facing launch. · Not affiliated with LifeScan Enterprises LLC or its OneTouch brand.</div>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

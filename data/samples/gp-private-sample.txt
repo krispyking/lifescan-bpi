@@ -1,0 +1,8 @@
+Family Clinic — private GP report (demo)
+Analyte                     Result    Unit       ref: low to high
+25-OH Vitamin D             28        ng/mL      ref: 30 to 100
+Ferritin                    80        ng/mL      ref: 30 to 400
+Vitamin B12                 500       pg/mL      ref: 200 to 900
+TSH                         1.9       mIU/L      ref: 0.4 to 4.0
+Magnesium                   0.86      mmol/L     ref: 0.75 to 0.95
+Zinc                        12.0      umol/L     ref: 11 to 24
