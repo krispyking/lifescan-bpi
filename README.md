@@ -30,7 +30,7 @@ API (local server):
 
 | Area | State |
 |---|---|
-| Marker catalogue (22 markers) and report/low/high flagging | done — ranges are illustrative defaults; report ranges take precedence |
+| Marker catalogue (23 markers) and report/low/high flagging | done — ranges are illustrative defaults; report ranges take precedence |
 | Synlab, AXA and private-GP text formats (text + text-layer PDF) | done, tested on synthetic sample files |
 | Goal → marker mapping for all four goals | done |
 | Evidence-tier rule set and ranked discussion list | done, **draft — requires clinical sign-off** |

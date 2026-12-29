@@ -14,13 +14,13 @@ flagged `range_source = report`; otherwise the catalogue default is shown and th
 
 Reviewer to do:
 - [ ] Supply the official Synlab HK, AXA and GP range sheets (with units and sex/age splits).
-- [ ] Confirm or correct `src/markers.js` ranges for all 22 markers.
+- [ ] Confirm or correct `src/markers.js` ranges for all 23 markers.
 - [ ] Confirm the unit handling (current: no unit conversion; mismatch produces a warning).
 - [ ] Confirm whether any markers should be sex- or age-specific beyond ferritin/testosterone.
 
 ## 2. The discussion rules (`src/rules.js`)
 
-There are 28 rules. Each is a "discuss with your clinician" prompt; none gives a dose or names a
+There are 27 rules. Each is a "discuss with your clinician" prompt; none gives a dose or names a
 specific supplement dose.
 
 Reviewer to do:

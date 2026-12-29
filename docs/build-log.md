@@ -14,7 +14,7 @@ decisions on 2026-12-28).
 - Parser for three lab formats (Synlab, AXA, private GP), both plain text and text-layer PDF.
   Sample text + PDF files and PDF parity tests included.
 - Goal mapping for all four goals: Performance, Longevity, Hormonal Health, Recovery.
-- Draft rule set: 28 evidence-tiered discussion items; ranking by goal relevance, deviation, tier.
+- Draft rule set: 27 evidence-tiered discussion items; ranking by goal relevance, deviation, tier.
 - Safety: 5 contraindication gates and 6 clinician-referral triggers; both block recommendations.
 - 10 synthetic test panels documented and automated. `npm test`: 20/20 pass.
 - Beta frontend: goal, context, paste report, results table, flags, gates, tiered discussion list,
