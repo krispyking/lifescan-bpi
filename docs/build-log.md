@@ -10,7 +10,7 @@ decisions on 2026-12-28).
 
 - Repository created and cloned into the workspace at `Business Development/LifeScan AI/bpi-wave-1`.
 - Build scaffold (Node 24 ESM, no build step) and a local beta server.
-- Marker catalogue: 22 biomarkers with alias lookup, report-range precedence and flagging.
+- Marker catalogue: 23 biomarkers with alias lookup, report-range precedence and flagging.
 - Parser for three lab formats (Synlab, AXA, private GP), both plain text and text-layer PDF.
   Sample text + PDF files and PDF parity tests included.
 - Goal mapping for all four goals: Performance, Longevity, Hormonal Health, Recovery.
